@@ -1,0 +1,39 @@
+                    Which city among the top 10 cities by population has the lowest pollution (CO)?
+Rationale: This helps identify what is the best big city to live in if one is sensitive to pollution or have health issues affected by pollution.
+
+
+                 country                       city  population  NO2_Mean  O3_Mean  SO2_Mean  CO_Mean
+------------------------  -------------------------  ----------  --------  -------  --------  -------
+United States of America  Tucson                         524295      6.93    36.50      0.39   107.50
+
+... 9 more observations (showing 1 of 10)
+
+
+Out of the highest 10 cities in population, the lowest city in regards to CO pollution was Tucson in the United States
+Future Improvements: Add graph of highest polluted cities, and show how the CO pollution compares to the lowest polluted city
+                  Which city among the bottom 10 cities by population has the highest pollution (CO)? 
+Rationale:  This helps identify what is the worst little city to live in if one is sensitive to pollution or have health issues affected by pollution.
+
+
+                 country                       city  population  NO2_Mean  O3_Mean  SO2_Mean  CO_Mean
+------------------------  -------------------------  ----------  --------  -------  --------  -------
+United States of America  Burbank                        104709     18.44    19.00      1.90  2410.00
+
+... 9 more observations (showing 1 of 10)
+
+
+Out of the lowest 10 cities in population, the highest city in regards to CO pollution was Burbank in the United States
+Future Improvements: Add graph of lowest polluted cities, and show how the CO pollution compares to the highest polluted city
+                                What is the population of the lowest polluted city (CO)?
+Rationale: This helps identify what is the best overall city to live in if one is sensitive to pollution or have health issues affected by pollution.
+
+
+                 country                       city  population  NO2_Mean  O3_Mean  SO2_Mean  CO_Mean
+------------------------  -------------------------  ----------  --------  -------  --------  -------
+United States of America  Costa Mesa                     111918      9.90    30.00      0.62    90.00
+
+... 14 more observations (showing 1 of 15)
+
+
+The lowest CO level is in Costa Mesa in the United States which has 111918 people
+Future Improvements: Add graph of lowest polluted cities, and show how the CO pollution compares to the highest polluted city

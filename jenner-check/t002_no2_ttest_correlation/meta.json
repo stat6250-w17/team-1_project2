@@ -1,0 +1,12 @@
+{
+  "bundle": "t002_no2_ttest_correlation",
+  "source_file": "STAT6250-01_w17-team-1_project2_data_analysis_by_MG.sas",
+  "source_blob_sha": "fe06d875de1ae2d206e3deb27a7c220aee774886",
+  "source_commit": "b6cafbbe0401e52fc962b7bc6f72fbc4552d1e17",
+  "also_derived_from": {
+    "source_file": "STAT6250-01_w17-team-1_project2_data_preparation.sas",
+    "source_blob_sha": "254ace8957a15168ec6219f87d7795d9f8315934",
+    "source_commit": "b6cafbbe0401e52fc962b7bc6f72fbc4552d1e17"
+  },
+  "notes": "Author's NO2-vs-population statistical comparison (PROC CORR per country, PROC TTEST US vs Germany, PROC MEANS NO2/O3 by country) run against the author's own code unmodified. The upstream data-preparation script's five PROC HTTP fetches (now-dead filebin.ca URLs) were replaced with inline DATALINES matching the real column schemas of the team's committed data/*.xls and data/*.csv files. Exercises PROC CORR, PROC TTEST (pooled/Satterthwaite/Cochran + Folded F equality-of-variance), and PROC MEANS end to end."
+}

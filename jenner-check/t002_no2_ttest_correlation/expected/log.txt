@@ -1,0 +1,188 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA us12pop_raw
+
+NOTE: Processing inline DATALINES (15 lines)
+
+NOTE: Read 15 rows from DATALINES.
+NOTE: Wrote us12pop_raw (15 rows, 12 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA ger12pop_raw
+
+NOTE: Processing inline DATALINES (15 lines)
+
+NOTE: Read 15 rows from DATALINES.
+NOTE: Wrote ger12pop_raw (15 rows, 11 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA us12pol_raw
+
+NOTE: Processing inline DATALINES (20 lines)
+
+NOTE: Read 20 rows from DATALINES.
+NOTE: Wrote us12pol_raw (20 rows, 16 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA ger12pol_NO_raw
+
+NOTE: Processing inline DATALINES (15 lines)
+
+NOTE: Read 15 rows from DATALINES.
+NOTE: Wrote ger12pol_NO_raw (15 rows, 8 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA ger12pol_O_raw
+
+NOTE: Processing inline DATALINES (14 lines)
+
+NOTE: Read 14 rows from DATALINES.
+NOTE: Wrote ger12pol_O_raw (14 rows, 8 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=us12pop_raw
+
+NOTE: Read 15 rows from us12pop_raw.
+NOTE: Wrote us12pop_sorted (15 rows, 12 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC SORT data=ger12pop_raw
+
+NOTE: Read 15 rows from ger12pop_raw.
+NOTE: Wrote ger12pop_sorted (15 rows, 11 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC SORT data=us12pol_raw
+
+NOTE: Read 20 rows from us12pol_raw.
+NOTE: Wrote us12pol_sorted (20 rows, 16 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC SORT data=ger12pol_NO_raw
+
+NOTE: Read 15 rows from ger12pol_NO_raw.
+NOTE: Wrote ger12pol_NO_sorted (15 rows, 8 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC SORT data=ger12pol_O_raw
+
+NOTE: Read 14 rows from ger12pol_O_raw.
+NOTE: Wrote ger12pol_O_sorted (14 rows, 8 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC SORT data=us12pol_raw
+
+NOTE: Read 20 rows from us12pol_raw.
+NOTE: Wrote us12pol_raw (20 rows, 16 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC MEANS
+NOTE: Output dataset us12pol_avg has 16 observations and 10 variables.
+NOTE: PROC MEANS statement used.
+NOTE: DATA us12pol
+
+
+NOTE: Read 16 rows from us12pol_avg.
+NOTE: Wrote us12pol (16 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=ger12pol_NO_sorted
+
+NOTE: Read 15 rows from ger12pol_NO_sorted.
+NOTE: Wrote ger12pol_NO_sorted (15 rows, 8 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC MEANS
+NOTE: Output dataset ger12pol_NO_avg has 14 observations and 6 variables.
+NOTE: PROC MEANS statement used.
+NOTE: DATA ger12pol_NO
+
+
+NOTE: Read 14 rows from ger12pol_NO_avg.
+NOTE: Wrote ger12pol_NO (14 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=ger12pol_O_sorted
+
+NOTE: Read 14 rows from ger12pol_O_sorted.
+NOTE: Wrote ger12pol_O_sorted (14 rows, 8 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC MEANS
+NOTE: Output dataset ger12pol_O_avg has 14 observations and 6 variables.
+NOTE: PROC MEANS statement used.
+NOTE: DATA ger12pol_O
+
+
+NOTE: Read 14 rows from ger12pol_O_avg.
+NOTE: Wrote ger12pol_O (14 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA us_ger_pop
+
+
+NOTE: Read 15 rows from ger12pop_sorted.
+NOTE: Read 15 rows from us12pop_sorted.
+NOTE: Wrote us_ger_pop (30 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA us_ger_pol
+
+NOTE: Stream 1 processed 16 rows, max BY-group size: 1 (O(1) memory verified)
+NOTE: Stream 2 processed 14 rows, max BY-group size: 1 (O(1) memory verified)
+NOTE: Stream 3 processed 14 rows, max BY-group size: 1 (O(1) memory verified)
+
+NOTE: Wrote us_ger_pol (30 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=us_ger_pop
+
+NOTE: Read 30 rows from us_ger_pop.
+NOTE: Wrote us_ger_pop (30 rows, 3 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA us_ger_main
+
+NOTE: Stream 1 processed 30 rows, max BY-group size: 1 (O(1) memory verified)
+NOTE: Stream 2 processed 30 rows, max BY-group size: 1 (O(1) memory verified)
+
+NOTE: Wrote us_ger_main (31 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA us_ger_data
+
+
+NOTE: Read 30 rows from us_ger_main.
+NOTE: Wrote us_ger_data (30 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to What is the correlation of NO2 to population in the US versus Germany?.
+NOTE: Option TITLE2 changed to Rationale: The purpose of this analysis is try to identify the relationship of population to average NO2 levels in cities between the two countries..
+NOTE: Option FOOTNOTE1 changed to There was little correlation/relationship between the population and NO2 levels for either country..
+NOTE: Option FOOTNOTE2 changed to Using a significance value of .05, Germany's correlation p-value was .24 and the US's correlation p-vaue was .16. Bothe were higher than the designated significance value. We can conclude there is little correlation between population and average NO2 values for cities in both countries..
+NOTE: Option FOOTNOTE3 changed to Future analysis could include identifying correlations for SO2, O3, and CO to population. This will help to identify which emission type(s) is influenced by population the most and identify reasons for the correlation..
+NOTE: Option TITLE3 changed to US: Population to NO2 Correlation.
+NOTE: PROC CORR data=us_ger_data
+
+NOTE: Option TITLE3 changed to Germany: Population to NO2 Correlation.
+NOTE: PROC CORR data=us_ger_data
+
+NOTE: Option TITLE changed to Is the difference in average NO2 levels between cities in the United States and Germany significant?.
+NOTE: Option TITLE2 changed to Rationale: The purpose of this question is to identify if the difference in average city NO2 levels between the two countries are actually meaningful and better understand the difference between the two means..
+NOTE: Option TITLE3 changed to If it is significantly different, additional analysis can be conducted to better understand how their respective country is handling NO2 emissions..
+NOTE: Option FOOTNOTE1 changed to The two sample t-test resulted in P values less than .001 (lower than the significance value of .05). This can be interpreted as cities in the United States having a statistically significant lower NO2 levels compared to cities in Germany..
+NOTE: Option FOOTNOTE2 changed to The distribution of NO2 means in Germany was normally distributed versus U.S. not being normally distribution .
+NOTE: Option FOOTNOTE3 changed to These resuts were surprising. Germany is known to have more stringent emissions requirements than the US. Further analysis is needed to identify if their regulations focuses on a specific type of emissions like CO2 vs NO2..
+NOTE: PROC TTEST data=us_ger_data
+
+NOTE: ODS plot written: ttest_summary.spec.json
+NOTE: PROC TTEST ODS Graphics generated.
+NOTE: PROC TTEST statement used.
+NOTE: Option TITLE changed to What are the average NO2 and O3 levels for the US and Germany?.
+NOTE: Option TITLE2 changed to Rationale: The purpose of this question is to better understand pollution levels in 2012 between the two countries..
+NOTE: Option FOOTNOTE1 changed to Cities in Germany on average had higher average NO2 (34) and O3 (106) levels than the United States (NO2: 11 O3: 27)..
+NOTE: Option FOOTNOTE2 changed to Future analysis could include collecting more data from the United States and to perform a two sample t-test for O3..
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.

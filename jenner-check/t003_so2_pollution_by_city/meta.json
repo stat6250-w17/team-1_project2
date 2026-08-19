@@ -1,0 +1,12 @@
+{
+  "bundle": "t003_so2_pollution_by_city",
+  "source_file": "STAT6250-01_w17-team-1_project2_data_analysis_by_WF.sas",
+  "source_blob_sha": "679d115312cf4b5fc95c17e9fcf3233a8ed2895d",
+  "source_commit": "b6cafbbe0401e52fc962b7bc6f72fbc4552d1e17",
+  "also_derived_from": {
+    "source_file": "STAT6250-01_w17-team-1_project2_data_preparation.sas",
+    "source_blob_sha": "254ace8957a15168ec6219f87d7795d9f8315934",
+    "source_commit": "b6cafbbe0401e52fc962b7bc6f72fbc4552d1e17"
+  },
+  "notes": "Author's SO2-pollution-vs-population research questions (top-5/bottom-5 by population, lowest-SO2 city overall) run against the author's own PROC SORT + PROC PRINT pipeline. The upstream data-preparation script's five PROC HTTP fetches (now-dead filebin.ca URLs) were replaced with inline DATALINES matching the real column schemas of the team's committed data/*.xls and data/*.csv files; every merge/means/sort step below that point is the author's own code unmodified. With the mock sample, PROC PRINT surfaces the same cities as the author's own footnotes (Wilmington, Des Moines)."
+}
