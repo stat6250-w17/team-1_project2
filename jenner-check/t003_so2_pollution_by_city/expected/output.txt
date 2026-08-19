@@ -1,0 +1,39 @@
+                      What is the city in the top 5 cities by population that has the lowest SO2?
+Rationale: SO2 can affect both health and the environment.This analysis helps identify what is the best big city to live in..
+
+
+                 country                       city  population  NO2_Mean  O3_Mean  SO2_Mean  CO_Mean
+------------------------  -------------------------  ----------  --------  -------  --------  -------
+United States of America  Portland                       609456     10.75    28.00      0.70   245.00
+
+... 4 more observations (showing 1 of 5)
+
+
+Out of the top 5 cities in population, the city in regards to having lowest SO2 pollution was Tucson in the United States
+Future Improvements: Add graph of highest polluted cities, and show how the SO2 pollution compares to the lowest polluted city
+                     Which is the city in the bottom 5 cities by population that has highest SO2? 
+Rationale:  SO2 can affect both health and the environment.This analysis helps identify what is the worst small city to live in...
+
+
+                 country                       city  population  NO2_Mean  O3_Mean  SO2_Mean  CO_Mean
+------------------------  -------------------------  ----------  --------  -------  --------  -------
+United States of America  Wilmington                      71292     13.70    23.00      2.85   520.00
+
+... 4 more observations (showing 1 of 5)
+
+
+Out of the bottom 5 cities in population, the city in regards to having highest SO2 pollution was Wilmington in the United States
+Future Improvements: Add graph of lowest polluted cities, and show how the SO2 pollution compares to the highest polluted city
+                                What is the population of the city that has lowest SO2?
+Rationale: SO2 can affect both health and the environment.This analysis helps identify what is the best overall city to live in...
+
+
+                 country                       city  population  NO2_Mean  O3_Mean  SO2_Mean  CO_Mean
+------------------------  -------------------------  ----------  --------  -------  --------  -------
+United States of America  Des Moines                     206688     11.15    27.00      0.05   230.00
+
+... 14 more observations (showing 1 of 15)
+
+
+The city that has lowest SO2 level is Des Miones in the United States, which has population of 206,688.
+Future Improvements: Add graph of lowest polluted cities, and show how the SO2 pollution compares to the highest polluted city

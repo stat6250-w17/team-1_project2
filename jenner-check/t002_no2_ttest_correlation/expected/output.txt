@@ -1,0 +1,108 @@
+                         What is the correlation of NO2 to population in the US versus Germany?
+Rationale: The purpose of this analysis is try to identify the relationship of population to average NO2 levels in cities between the two countries.
+                                           US: Population to NO2 Correlation
+
+                    The CORR Procedure
+                    2 Variables:    population   NO2_Mean
+                    Simple Statistics
+Variable         N      Mean   Std Dev       Sum   Minimum   Maximum
+--------  --------  --------  --------  --------  --------  --------
+population        15  599349.86667  696687.00607  8990248.00000  71292.00000  2718782.00000
+NO2_Mean          16      13.20094       4.04952         211.22      6.93500       21.09500
+   Pearson Correlation Coefficients
+          Prob > |r| under H0: Rho=0
+          Number of Observations
+            population  NO2_Mean
+--------  --------  --------
+population   1.00000   0.52189
+              .       0.0460
+                15        15
+NO2_Mean   0.52189   1.00000
+            0.0460      .
+                15        16
+
+There was little correlation/relationship between the population and NO2 levels for either country.
+Using a significance value of .05, Germany's correlation p-value was .24 and the US's correlation p-vaue was .16. Bothe were higher than the designated significance value. We can conclude there is little correlation between population and average NO2 values for cities in both countries.
+Future analysis could include identifying correlations for SO2, O3, and CO to population. This will help to identify which emission type(s) is influenced by population the most and identify reasons for the correlation.
+                         What is the correlation of NO2 to population in the US versus Germany?
+Rationale: The purpose of this analysis is try to identify the relationship of population to average NO2 levels in cities between the two countries.
+                                         Germany: Population to NO2 Correlation
+
+                    The CORR Procedure
+                    2 Variables:    population   NO2_Mean
+                    Simple Statistics
+Variable         N      Mean   Std Dev       Sum   Minimum   Maximum
+--------  --------  --------  --------  --------  --------  --------
+population        14  754871.07143  940237.36247  10568195.00000  63076.00000  3501872.00000
+NO2_Mean          14      27.46071      10.38263          384.45     15.60000       48.30000
+   Pearson Correlation Coefficients, N = 14
+          Prob > |r| under H0: Rho=0
+            population  NO2_Mean
+--------  --------  --------
+population   1.00000   0.78977
+              .       0.0008
+NO2_Mean   0.78977   1.00000
+            0.0008      .
+
+There was little correlation/relationship between the population and NO2 levels for either country.
+Using a significance value of .05, Germany's correlation p-value was .24 and the US's correlation p-vaue was .16. Bothe were higher than the designated significance value. We can conclude there is little correlation between population and average NO2 values for cities in both countries.
+Future analysis could include identifying correlations for SO2, O3, and CO to population. This will help to identify which emission type(s) is influenced by population the most and identify reasons for the correlation.
+          Is the difference in average NO2 levels between cities in the United States and Germany significant?
+Rationale: The purpose of this question is to identify if the difference in average city NO2 levels between the two countries are actually meaningful and better understand the difference between the two means.
+If it is significantly different, additional analysis can be conducted to better understand how their respective country is handling NO2 emissions.
+
+                                The TTEST Procedure                                 
+                                Variable:  NO2_Mean                                 
+
+country                          N      Mean   Std Dev   Std Err   Minimum   Maximum
+------------------------  --------  --------  --------  --------  --------  --------
+Germany                         14   27.4607   10.3826    2.7749   15.6000   48.3000
+United States of America        16   13.2009    4.0495    1.0124    6.9350   21.0950
+Diff (1-2)                           14.2598                                        
+
+country                   Lower CL Mean      Mean  Upper CL Mean  Lower CL Std Dev   Std Dev  Upper CL Std Dev
+------------------------  -------------  --------  -------------  ----------------  --------  ----------------
+Germany                         21.4660   27.4607        33.4555            7.5269   10.3826           16.7269
+United States of America        11.0431   13.2009        15.3588            2.9914    4.0495            6.2674
+Diff (1-2)                       8.5098   14.2598        20.0098            6.0870    7.6704           10.3738
+
+Method         Variances        DF   t Value  Pr > |t|
+-------------  ---------  --------  --------  --------
+Pooled         Equal            28      5.08    <.0001
+Satterthwaite  Unequal        16.4      4.83    0.0002
+Cochran        Unequal           .      4.83    0.0003
+
+   Equality of Variances    
+
+Method     F Value    Pr > F
+--------  --------  --------
+Folded F      6.57    0.0009
+
+
+The two sample t-test resulted in P values less than .001 (lower than the significance value of .05). This can be interpreted as cities in the United States having a statistically significant lower NO2 levels compared to cities in Germany.
+The distribution of NO2 means in Germany was normally distributed versus U.S. not being normally distribution 
+These resuts were surprising. Germany is known to have more stringent emissions requirements than the US. Further analysis is needed to identify if their regulations focuses on a specific type of emissions like CO2 vs NO2.
+                             What are the average NO2 and O3 levels for the US and Germany?
+  Rationale: The purpose of this question is to better understand pollution levels in 2012 between the two countries.
+
+                                                  The MEANS Procedure
+
+                                              Analysis Variable : NO2_Mean
+
+        country                               N           Mean        Std Dev        Minimum        Maximum
+        ---------------------------------------------------------------------------------------------------
+        Germany                              14     27.4607143     10.3826256     15.6000000     48.3000000
+        United States of America             16     13.2009375      4.0495239      6.9350000     21.0950000
+        ---------------------------------------------------------------------------------------------------
+
+                                              Analysis Variable : O3_Mean
+
+        country                               N           Mean        Std Dev        Minimum        Maximum
+        ---------------------------------------------------------------------------------------------------
+        Germany                              14     98.8807143      8.2709077     82.9000000    109.3800000
+        United States of America             16     25.1875000      5.5673902     15.5000000     36.5000000
+        ---------------------------------------------------------------------------------------------------
+
+
+Cities in Germany on average had higher average NO2 (34) and O3 (106) levels than the United States (NO2: 11 O3: 27).
+Future analysis could include collecting more data from the United States and to perform a two sample t-test for O3.
